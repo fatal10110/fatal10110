@@ -1,33 +1,19 @@
 # Hi, I'm Artur
 
-I build tools for testing Redis-compatible applications and decoding game textures with WebAssembly.
+Software architect and backend engineer, building server-side systems since 2011. Currently at Moon Active, where I also drive inner-source adoption; before that, Microsoft and Gett. I work mostly in Go, Node.js and Kubernetes.
 
-## Decode game textures in JavaScript
+Lately I focus on AI-assisted engineering: getting coding agents to plan, build and review real changes reliably.
 
-**[texture2ddecoder-wasm](https://github.com/fatal10110/texture2ddecoder-wasm)** brings Texture2DDecoder to the browser and Node.js. Decode ASTC, BCn, ETC, PVRTC, and Crunch textures without a native build toolchain. Includes TypeScript definitions.
+## AI-assisted engineering
 
-[Try the browser demo](https://fatal10110.github.io/texture2ddecoder-wasm/) · [Quick start](https://github.com/fatal10110/texture2ddecoder-wasm/blob/main/QUICK_START.md) · [npm](https://www.npmjs.com/package/texture2ddecoder-wasm)
+- **[lanewright](https://github.com/fatal10110/lanewright)**: runs big changes through Claude Code as parallel lanes. Plan, implement, review and merge, one PR per lane.
+- **[acis_golang](https://github.com/fatal10110/acis_golang)**: a large Java game server ported to Go by AI agents, as an experiment in agent-driven porting of a real codebase.
 
-```sh
-npm install texture2ddecoder-wasm
-```
+## Developer tools
 
-## Test with your real Redis client
+- **[js-redis-server](https://github.com/fatal10110/js-redis-server)**: in-memory Redis-compatible server for Node.js tests. Your real ioredis or node-redis client, no Redis binary or Docker. [Demo](https://fatal10110.github.io/js-redis-server/)
+- **[lua-redis-wasm](https://github.com/fatal10110/lua-redis-wasm)**: Redis's Lua 5.1 engine in WebAssembly, powering scripting in js-redis-server.
+- **[unity-asset-reader](https://github.com/fatal10110/unity-asset-reader)**: read Unity AssetBundles in the browser and Node.js, with textures decoded in WebAssembly. [Demo](https://fatal10110.github.io/unity-asset-reader/)
+- **[turboHTTP](https://github.com/fatal10110/turboHTTP)**: modular HTTP client for Unity with HTTP/2, retries, caching and tracing.
 
-**[js-redis-server](https://github.com/fatal10110/js-redis-server)** is an in-memory Redis-compatible server for Node.js tests. Connect your existing ioredis or node-redis client over a real socket, without installing Redis. Supports standalone and cluster modes, plus Lua scripting.
-
-[Try the browser demo](https://fatal10110.github.io/js-redis-server/) · [Test examples](https://github.com/fatal10110/js-redis-server#use-as-a-redis-mock-in-tests) · [npm](https://www.npmjs.com/package/js-redis-server)
-
-```sh
-npm install --save-dev js-redis-server
-```
-
-## Embed Redis-style Lua scripting
-
-**[lua-redis-wasm](https://github.com/fatal10110/lua-redis-wasm)** powers scripting in js-redis-server. Use the Lua 5.1 engine separately when you need binary-safe arguments, Redis libraries, and JavaScript callbacks for Redis commands.
-
-[API and examples](https://github.com/fatal10110/lua-redis-wasm#quick-start) · [npm](https://www.npmjs.com/package/lua-redis-wasm)
-
-## Feedback welcome
-
-Trying one of these in your project? Open an issue in its repository with your use case, a bug reproduction, or a missing example. If a project is useful to you, a star helps others find it.
+**Stack:** Go · TypeScript/Node.js · Kubernetes · WebAssembly · C#
